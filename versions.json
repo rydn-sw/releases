@@ -1,11 +1,11 @@
 {
-  "generated": "2026-10-29",
+  "generated": "2027-01-01",
   "apps": {
     "voygr": {
-      "version": "V30",
-      "versionCode": 3000,
+      "version": "V31.5",
+      "versionCode": 3105,
       "page": "https://rydnsoftware.com/voygr/",
-      "published": "2026-10-20"
+      "published": "2027-01-01"
     },
     "player": {
       "version": "V22.1",
