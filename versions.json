@@ -8,16 +8,16 @@
       "published": "2027-01-01"
     },
     "player": {
-      "version": "V22.1",
-      "versionCode": 2210,
+      "version": "V22.2",
+      "versionCode": 2220,
       "page": "https://rydnsoftware.com/player/",
-      "published": "2026-10-18"
+      "published": "2026-12-27"
     },
     "dostack": {
-      "version": "V30.1",
-      "versionCode": 3001,
+      "version": "V30.3",
+      "versionCode": 3003,
       "page": "https://rydnsoftware.com/dostack/",
-      "published": "2026-10-29"
+      "published": "2026-11-22"
     },
     "habits": {
       "version": "V2",
